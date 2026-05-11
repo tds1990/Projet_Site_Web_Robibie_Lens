@@ -1,0 +1,75 @@
+h1 {
+    font-size: 4em;
+    color: #A5B4FC;
+}
+h2 {
+    font-size: 2em;
+    color: black;
+}
+p {
+    font-size: 1.2em;
+    color: white;
+}
+span {
+    font-size: 1.2em;
+    color: #A5B4FC;
+}
+.sec_portrait {
+    background-color: #1F2039 ;
+}
+.sec_parler_projet {
+    background-color: #1F2039 ;
+}
+ .container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 60px;
+    width:75%;
+    margin: auto;
+    padding: auto;
+}
+.presentation {
+    width: 600px;
+    height: auto;
+    align-items: normal;
+}
+.Ecrivez_moi {
+    border-radius: 50px 50px 50px 50px;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    background-color:#A8A8E5;
+    border: 2px none;
+    padding: 10px;
+    margin: 20px;
+    text-align: center;
+    height: auto;
+    width: 200px;
+}
+form {
+    gap: 10px;
+    width: 80%;
+    margin: auto;
+    align-items: center;
+}
+input, textarea {
+    width: 30%;
+    padding: 30px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    border-radius: 50px 50px 50px 50px;
+    font-size: 1.5em;
+    font-weight: normal;
+    color: white;
+    background-color:#A8A8E5;
+    border: 2px none;
+    padding: 10px;
+    margin: 20px;
+    text-align: center;
+    height: auto;
+    width: 200px;
+}
